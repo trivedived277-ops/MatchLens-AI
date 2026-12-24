@@ -1,0 +1,10 @@
+node_modules
+.npm-cache
+.cache
+.git
+.venv
+.env
+dist
+docs
+*.zip
+__pycache__

@@ -1,0 +1,10 @@
+# MatchLens AI v0.4 — validation
+- 27 JavaScript unit checks passed (xG, simulation determinism, replay, formations, tactics, 114 club selection, fixture normalization, missing-score and live-status handling; seven added tests for the five-substitution/three-window rules, halftime exemption, deterministic earlier events, fresh-player impact, both sides’ automatic coaching, eligible participants, bench validation, formation continuity and synthetic knock replacement).
+- 5 Python unit/integration checks passed (licensed import validation, optional score provider disabled-by-default, cache/security headers, no token exposure, provider field normalization).
+- 1 compiled React JSDOM UI integration smoke passed: welcome page/logo, simulation from offline start, manual substitution at minute 1 and actual updated squad/log, all analytics/replay, 50-run what-if series, club matchup, Match Centre fallback, UEFA cup missing-data state, unavailable live backend.
+- Vite production build passed. The separate GitHub Pages standalone HTML uses a SHA-256 script CSP hash. No raw StatsBomb records are bundled.
+- Historical data integration replay: 51 Euro 2024 matches, 102 team analyses, 1303 valid non-penalty shots, 273 formation events and 102 passing networks. Model performance remains ROC-AUC 0.76470 held-out, Brier 0.05474 (constant baseline 0.06301), log loss 0.21035.
+- OpenFootball 2026/27 six league names/fixture snapshot verified; there are 114 real clubs. Generated club matches are synthetic, not actual predicted or official scores.
+- API backend was tested via mocks only; no live provider token configured or real paid API accessed. UEFA current-cup coverage, extra tournament xG training, live passing/22-player tracking await verified, authorized feeds. No manual visual browser test claimed.
+
+- Total: 33 automated checks (27 JS + 5 Python + 1 compiled React smoke). The simulated engine remains illustrative and is not validated as a professional physics, medical or live-tracking model.
