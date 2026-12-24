@@ -1,9 +1,9 @@
-# MatchLens AI ⚽ — v0.4
+# MatchLens AI ⚽ — v0.5
 
 An independent football intelligence portfolio project: **real match event analytics + an interpretable expected goals model**. Built in React, Vite and Python/scikit-learn.
 
-## Professional product release (v0.4)
-- Custom MatchLens SVG logo, favicon, welcome page, product feature cards and hash-route navigation.
+## Professional product release (v0.5)
+- User-supplied MatchLens brand sheet: primary logo in welcome, secondary lockup in navbar, submark inside the workspace and SVG favicon viewport. Source JPEG preserved byte-for-byte; no generated replacement logo.
 - Premium Obsidian #0B0D10, Midnight Charcoal #1B1E24, Slate Gray #262A32, Warm Off-White #F4F2ED, and Champagne Gold #C5A059 palette; pitch greens retain functional meaning.
 - Responsive layouts, keyboard-focus styles, skip links, semantic navigation, reduced-motion mode and descriptive chart labels.
 - Club Match Lab: 114 real named clubs from 2026/27 Premier League, La Liga, Bundesliga, Serie A, Ligue 1 and Primeira Liga (Portugal). Cross-league matchups, user-edited starting XIs, 75 neutral hypothetical ratings, no invented official formations or performance ratings.
@@ -13,7 +13,7 @@ An independent football intelligence portfolio project: **real match event analy
 ## Data coverage and live-score architecture
 Club identities and domestic fixtures: [OpenFootball](https://github.com/openfootball/football.json), public domain/CC0, 2026/27, pinned fallback snapshot commit `d2e7f3a19cc33c927bc094a6206e6251475cfa20`. 114 club identities across six leagues (20 English, 20 Spanish, 18 German, 20 Italian, 18 French, 18 Portuguese). Browser refresh reads current provider files; fetched timestamp is not source update timestamp. No guaranteed live score clocks are inferred from dates. UEFA Champions League, Europa League, Conference League and Super Cup have official links where current open feed data cannot be verified.
 
-Team logos and photos are not included, only plain names/fictional monograms.
+33 file-specific Wikimedia Commons club identity images (some simplified logos / wordmarks) and all 24 Euro 2024 national flags from MIT-licensed flag-icons are bundled. 81 clubs without verified reuse-compatible crest artwork display a plainly labeled non-official monogram. National flags are not federation crests. No team affiliation, sponsorship or endorsement is claimed. Club names and artwork are used only for team identification. Trademark rights remain with respective owners. Each club image has a source, author and license in the in-app Team artwork & image credits and src/data/team-identities.json. The flag-icons MIT notice is bundled; trademarks and unavailable crests are not inferred.
 Match-level scores do not supply individual passes or player locations. Real event
 analytics currently work for Euro 2024 only. Live positions for all 22 players
 need a licensed tracking feed, e.g. [SkillCorner](https://skillcorner.com/sports/football);
@@ -42,7 +42,7 @@ and database; they are not part of this frontend-first release.
 - Completed passing network, strongest connections, player on-ball event density heatmap.
 - Model lab with held-out evaluation, sample size, limitations and transparent dataset coverage.
 
-## Custom Simulation Lab and match-day substitutions (v0.4)
+## Custom Simulation Lab and match-day substitutions
 
 Switch from Real match explorer to **Simulation lab**. Name two fictional teams and
 optionally enter 11 custom player names per team. Choose among seven formations
@@ -136,6 +136,8 @@ Data source: [StatsBomb Open Data](https://github.com/hudl/open-data), pinned co
 - `src/simulator.js`: seeded custom match engine and Monte Carlo scenario series
 - `scripts/smoke_ui.mjs`: compiled React offline simulation smoke test
 - `src/main.jsx`: dashboard and visualizations
+- `src/BrandArtwork.jsx`, `src/TeamIdentity.jsx`: supplied brand viewports, attributed team icons, and fallbacks
+- `src/data/team-identities.json`, `src/assets/team-identities/`: verified image manifest, assets and license; `scripts/fetch_team_identities.py` reproduces source selection
 - `src/style.css`: responsive visual system
 - `src/data/xg-model.json`: trained coefficients and validation summary
 - `scripts/train_xg.py`: reproduce model and ingest authorized extra shots
@@ -170,3 +172,7 @@ Copy `MatchLens-AI-preview.html` to `docs/index.html` and commit the updated
 sources and docs file. Do not commit the raw event cache. The static site fetches
 authorized event data directly from the provider, and offline Simulation Lab is
 independent of that connection.
+
+## Live showcase and deployment note
+
+The current public GitHub Pages site is [MatchLens AI](https://trivedived277-ops.github.io/MatchLens-AI/) and the free branded site is [MatchLens Lab](https://matchlens-lab.pages.dev/). These were manually deployed, so uploading this archive alone does not update either site. For the existing Cloudflare Pages direct-upload project, upload only the compiled standalone `docs/index.html` at the root of the new deployment. To update the current GitHub Pages root deployment, replace its root `index.html` with the standalone compiled file (not the Vite development entry point). The full source ZIP retains the normal `docs/` publishing path.

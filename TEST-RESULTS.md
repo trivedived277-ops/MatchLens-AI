@@ -1,5 +1,5 @@
-# MatchLens AI v0.4 — validation
-- 27 JavaScript unit checks passed (xG, simulation determinism, replay, formations, tactics, 114 club selection, fixture normalization, missing-score and live-status handling; seven added tests for the five-substitution/three-window rules, halftime exemption, deterministic earlier events, fresh-player impact, both sides’ automatic coaching, eligible participants, bench validation, formation continuity and synthetic knock replacement).
+# MatchLens AI v0.5 — validation
+- 29 JavaScript unit checks passed (xG, simulation determinism, replay, formations, tactics, 114 club selection, fixture normalization, missing-score and live-status handling; seven added tests for the five-substitution/three-window rules, halftime exemption, deterministic earlier events, fresh-player impact, both sides’ automatic coaching, eligible participants, bench validation, formation continuity and synthetic knock replacement).
 - 5 Python unit/integration checks passed (licensed import validation, optional score provider disabled-by-default, cache/security headers, no token exposure, provider field normalization).
 - 1 compiled React JSDOM UI integration smoke passed: welcome page/logo, simulation from offline start, manual substitution at minute 1 and actual updated squad/log, all analytics/replay, 50-run what-if series, club matchup, Match Centre fallback, UEFA cup missing-data state, unavailable live backend.
 - Vite production build passed. The separate GitHub Pages standalone HTML uses a SHA-256 script CSP hash. No raw StatsBomb records are bundled.
@@ -7,4 +7,6 @@
 - OpenFootball 2026/27 six league names/fixture snapshot verified; there are 114 real clubs. Generated club matches are synthetic, not actual predicted or official scores.
 - API backend was tested via mocks only; no live provider token configured or real paid API accessed. UEFA current-cup coverage, extra tournament xG training, live passing/22-player tracking await verified, authorized feeds. No manual visual browser test claimed.
 
-- Total: 33 automated checks (27 JS + 5 Python + 1 compiled React smoke). The simulated engine remains illustrative and is not validated as a professional physics, medical or live-tracking model.
+- Total: 35 automated checks (29 JS + 5 Python + 1 compiled React smoke). The simulated engine remains illustrative and is not validated as a professional physics, medical or live-tracking model.
+
+- v0.5: supplied reference sheet remains byte-identical in source; primary/secondary/submark viewports and favicon crop verified; 33 club artwork identities and 24 flags verified against manifest/asset files, no official logo claim for fallback monograms. Compiled UI checks exercise supplied brand variants, national flags using an isolated test fixture, actual club art and fallback in selector/score, and fixture badges. The 33 club asset-specific source/author/license entries are visible in app. Direct manual visual browser inspection was unavailable in this workspace (headless browser executable missing).
