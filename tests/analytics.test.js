@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {features,predict,analyze,network,heatmap,formationNature,formationPositions,cumulative} from '../src/analytics.js';
+const model=JSON.parse(readFileSync(new URL('../src/data/xg-model.json',import.meta.url),'utf8'));
+const shot=(x,y,opts={})=>({id:'s',period:1,minute:20,second:0,type:{name:'Shot'},team:{id:1},location:[x,y],player:{id:1,name:'Demo A'},shot:{type:{name:'Open Play'},body_part:{name:'Right Foot'},outcome:{name:'Goal'},...opts}});
+const pass=(ok=true)=>({period:1,type:{name:'Pass'},team:{id:1},player:{id:1,name:'Demo A'},location:[40,30],pass:{end_location:[60,30],recipient:{id:2,name:'Demo B'},...(ok?{}:{outcome:{name:'Incomplete'}})}});
+test('central shot closer to goal has larger angle and higher model probability',()=>{assert.ok(features(shot(110,40))[1]>features(shot(90,40))[1]);assert.ok(predict(shot(110,40),model)>predict(shot(90,40),model));assert.ok(predict(shot(110,40),model)<1)});
+test('penalties excluded and different teams and shootouts do not enter analytics',()=>{const a=analyze([shot(108,40),shot(108,40,{type:{name:'Penalty'}}),{...shot(110,40),team:{id:2}},{...shot(110,40),period:5},pass(),pass(false)],1,model);assert.equal(a.shots.length,2);assert.equal(a.shots[1].xg,null);assert.equal(a.totalXg,predict(a.shots[0],model));assert.equal(a.passes.length,2);assert.equal(a.complete.length,1);assert.equal(a.completion,50);assert.equal(a.progressive,1)});
+test('passing edges count completed links and use mean origins/receipts',()=>{const n=network([pass(),pass()]);assert.equal(n.edges[0].count,2);assert.equal(n.nodes.length,2);assert.equal(n.nodes.find(v=>v.id===2).x,60)});
+test('event density counts on-ball actions and respects bounds',()=>{const result=heatmap([pass(),shot(120,80),{...shot(108,40),player:{id:99}}, {...shot(50,50),type:{name:'Pressure'}}],1);assert.equal(result.total,2);assert.equal(result.counts.at(-1),1)});
+test('recorded formation and nominal player role coordinates',()=>{assert.equal(formationNature('4231').label,'4-2-3-1');const lineup=[{player:{id:3,name:'Keeper'},position:{id:1,name:'Goalkeeper'},jersey_number:1}];const rows=formationPositions({lineup});assert.equal(rows[0].x,8);assert.equal(rows[0].role,'Goalkeeper')});
+test('cumulative xG stays flat through penalty and finishes at total',()=>{const a=analyze([shot(100,40),shot(110,40,{type:{name:'Penalty'}})],1,model);const rows=cumulative(a.shots);assert.equal(rows.at(-1).value,a.totalXg);assert.equal(rows[0].value,0)});
+test('trained evaluation is held-out and improves constant baseline in this sample',()=>{assert.equal(model.sample.train_matches+model.sample.test_matches,model.sample.matches);assert.equal(model.sample.train_shots+model.sample.test_shots,model.sample.shots);assert.ok(model.evaluation.model.brier<model.evaluation.constant_baseline.brier);assert.ok(model.evaluation.model.roc_auc>.5)});

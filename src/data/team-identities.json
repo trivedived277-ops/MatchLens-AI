@@ -1,0 +1,524 @@
+{
+  "AC Milan": {
+    "file": "club-01.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+    "author": "A.C. Milan Uploaded by Vargklo at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+    "description": "Logo dell'AC Milan",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "AC Monza": {
+    "file": "club-02.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Monza.png",
+    "author": "AC Monza Uploaded by Giorgio Pallavicini",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Monza.png",
+    "description": "Logo dell'AC Monza",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "ACF Fiorentina": {
+    "file": "club-03.png",
+    "source": "https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg",
+    "author": "FutureBrand Creative Agency / ACF Fiorentina S.r.l. a socio unico",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg",
+    "description": "2022 logo of ACF Fiorentina.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Atalanta BC": {
+    "file": "club-05.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Atalanta_BC.png",
+    "author": "Atalanta BC",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Atalanta_BC.png",
+    "description": "New logo of Atalanta BC, from Italy.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Bologna FC 1909": {
+    "file": "club-06.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Bologna_F.C._1909_logo.svg",
+    "author": "Bologna FC",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bologna_F.C._1909_logo.svg",
+    "description": "Escudo del Bologna FC 1909",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Como 1907": {
+    "file": "club-07.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Calcio_Como_-_logo_(Italy,_2019-).svg",
+    "author": "Como 1907 srl",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Calcio_Como_-_logo_(Italy,_2019-).svg",
+    "description": "Como 1907 logo, 2019",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "FC Internazionale Milano": {
+    "file": "club-08.png",
+    "source": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+    "author": "FC Internazionale Milano S.p.A. / Bureau Borsche",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+    "description": "New logo of Inter Milano ( since 2021 ).",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Juventus FC": {
+    "file": "club-09.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+    "author": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+    "description": "The logo/icon of Juventus FC, introduced in their 2017 rebrand and used as main logo since 2020.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Parma Calcio 1913": {
+    "file": "club-10.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Parma_Calcio_1913_(adozione_2016).svg",
+    "author": "Parma Calcio 1913",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Logo_Parma_Calcio_1913_(adozione_2016).svg",
+    "description": "Parma Calcio 1913 logo from 2016",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "SS Lazio": {
+    "file": "club-11.png",
+    "source": "https://commons.wikimedia.org/wiki/File:S.S._Lazio_logo.svg",
+    "author": "S.S. Lazio",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:S.S._Lazio_logo.svg",
+    "description": "Società Sportiva Lazio logo.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "SSC Napoli": {
+    "file": "club-12.png",
+    "source": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2024_(deep_blue_navy).svg",
+    "author": "Logo: SSC Napoli S.p.A. Upload: The White Lion",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2024_(deep_blue_navy).svg",
+    "description": "Logo of SSC Napoli (2024), new version",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Udinese Calcio": {
+    "file": "club-13.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Udinese_Calcio_2010.svg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Udinese_Calcio_2010.svg",
+    "description": "Logo des italienischen Fußballvereins Udinese Calcio",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "1. FC Köln": {
+    "file": "club-14.png",
+    "source": "https://commons.wikimedia.org/wiki/File:1._FC_Koeln_Logo_2014%E2%80%93.svg",
+    "author": "1. FC Köln",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Das Wappen des 1. FC Köln.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "1. FSV Mainz 05": {
+    "file": "club-15.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Mainz_05.svg",
+    "author": "1. FSV Mainz 05",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Logo_Mainz_05.svg",
+    "description": "Logo des 1. FSV Mainz 05",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Borussia Dortmund": {
+    "file": "club-16.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+    "author": "Lispir ( Lispir )",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+    "description": "Logo of Borussia Dortmund, German football team.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Borussia Mönchengladbach": {
+    "file": "club-17.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Borussia_M%C3%B6nchengladbach_logo.svg",
+    "author": "Borussia Mönchengladbach",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Borussia_M%C3%B6nchengladbach_logo.svg",
+    "description": "Borussia Mönchengladbach Logo",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "FC Bayern München": {
+    "file": "club-18.png",
+    "source": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
+    "author": "FC Bayern Munich",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
+    "description": "The logo of FC Bayern Munich – association football club in Munich, Germany",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "FC Schalke 04": {
+    "file": "club-19.png",
+    "source": "https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg",
+    "author": "FC Schalke 04",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg",
+    "description": "Logo des FC Schalke 04",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Hamburger SV": {
+    "file": "club-20.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg",
+    "author": "Hamburger SV",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg",
+    "description": "The logo of Hamburger SV",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "SC Paderborn 07": {
+    "file": "club-21.png",
+    "source": "https://commons.wikimedia.org/wiki/File:SC_Paderborn_07_Logo_new.svg",
+    "author": "SC Paderborn 07 e.V.",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SC_Paderborn_07_Logo_new.svg",
+    "description": "Logo of the SC Paderborn (in use since January 2018)",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "SV 07 Elversberg": {
+    "file": "club-22.png",
+    "source": "https://commons.wikimedia.org/wiki/File:SV_Elversberg_Logo_2021.svg",
+    "author": "SV Elversberg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SV_Elversberg_Logo_2021.svg",
+    "description": "SV Elversberg Logo ab 2021",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "SV Werder Bremen": {
+    "file": "club-23.png",
+    "source": "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg",
+    "description": "Vereinslogo des Werder Bremen",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "TSG 1899 Hoffenheim": {
+    "file": "club-24.png",
+    "source": "https://commons.wikimedia.org/wiki/File:TSG_Logo-Standard_4c.png",
+    "author": "Template:Lalilu123",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:TSG_Logo-Standard_4c.png",
+    "description": "Logo der TSG 1899 Hoffenheim",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "VfB Stuttgart": {
+    "file": "club-25.png",
+    "source": "https://commons.wikimedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg",
+    "author": "VfB Stuttgart",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg",
+    "description": "club crest of VfB Stuttgart from 1949 to 1994 and from season 2014-15",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Angers SCO": {
+    "file": "club-26.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Angers_Sporting_Club_de_l%27Ouest_logo.svg",
+    "author": "Angers Sporting Club de l'Ouest",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Angers_Sporting_Club_de_l%27Ouest_logo.svg",
+    "description": "Logo of French football club Angers Sporting Club de l'Ouest",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "ES Troyes AC": {
+    "file": "club-27.png",
+    "source": "https://commons.wikimedia.org/wiki/File:ES_Troyes_AC.svg",
+    "author": "Espérance Sportive Troyes Aube Champagne",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:ES_Troyes_AC.svg",
+    "description": "Logo de l'Espérance Sportive Troyes Aube Champagne : club de football de la ville de Troyes.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "OGC Nice": {
+    "file": "club-28.png",
+    "source": "https://commons.wikimedia.org/wiki/File:OGC_Nice_(simplified_logo).svg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:OGC_Nice_(simplified_logo).svg",
+    "description": "Logo of OGC Nice without eagle and banner",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Olympique de Marseille": {
+    "file": "club-29.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+    "author": "Olympique de Marseille",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+    "description": "Logo of the Olympique de Marseille since 8 April 2026.",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Académico de Viseu FC": {
+    "file": "club-30.png",
+    "source": "https://commons.wikimedia.org/wiki/File:A.C._Viseu.svg",
+    "author": "Académico de Viseu FC",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:A.C._Viseu.svg",
+    "description": "The logo of Académico de Viseu FC – professional association football club based in Viseu, Portugal",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "CF Estrela da Amadora": {
+    "file": "club-31.png",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C3%ADmbolo_Estrela_da_Amadora.svg",
+    "author": "C.F. Estrela da Amadora",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:S%C3%ADmbolo_Estrela_da_Amadora.svg",
+    "description": "Símbolo do Clube de Futebol Estrela da Amadora (CFEA) Logo",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "RC Celta de Vigo": {
+    "file": "club-32.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Escudo_RC_Celta_de_Vigo.svg",
+    "author": "File:Coa Illustration Shield Heater.svg by User:Madboy74 File:Corona real cerrada.svg by User:HansenBCN File:Cross Santiago.svg by User:WarX derivative work by Elisardojm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Escudo do Celta de Vigo, \" en campo de azur, doble orla de prata aberta á sinistra que son as iniciais do Club Celta. O escudo leva de fondo a Cruz de Santiago de goles. Ó timbre coroa real pechada .\"",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Albania": {
+    "file": "flag-al.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/al.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Austria": {
+    "file": "flag-at.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/at.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Belgium": {
+    "file": "flag-be.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/be.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Croatia": {
+    "file": "flag-hr.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/hr.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Czech Republic": {
+    "file": "flag-cz.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/cz.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Denmark": {
+    "file": "flag-dk.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/dk.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "England": {
+    "file": "flag-gb-eng.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/gb-eng.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "France": {
+    "file": "flag-fr.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/fr.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Georgia": {
+    "file": "flag-ge.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/ge.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Germany": {
+    "file": "flag-de.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/de.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Hungary": {
+    "file": "flag-hu.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/hu.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Italy": {
+    "file": "flag-it.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/it.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Netherlands": {
+    "file": "flag-nl.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/nl.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Poland": {
+    "file": "flag-pl.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/pl.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Portugal": {
+    "file": "flag-pt.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/pt.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Romania": {
+    "file": "flag-ro.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/ro.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Scotland": {
+    "file": "flag-gb-sct.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/gb-sct.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Slovakia": {
+    "file": "flag-sk.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/sk.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Slovenia": {
+    "file": "flag-si.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/si.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Spain": {
+    "file": "flag-es.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/es.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Switzerland": {
+    "file": "flag-ch.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/ch.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Turkey": {
+    "file": "flag-tr.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/tr.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "Ukraine": {
+    "file": "flag-ua.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/ua.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  },
+  "AS Roma": {
+    "file": "club-04.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AS_ROMA_Text_Logo_2020_-_2021_.svg",
+    "author": "Associazione Sportiva Roma S.p.A.",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:AS_ROMA_Text_Logo_2020_-_2021_.svg",
+    "description": "Wordmark of A.S. Roma (2020–).",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Liverpool FC": {
+    "file": "club-33.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Liverpool_FC_(2024).png",
+    "author": "Liverpool FC",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Logo_Liverpool_FC_(2024).png",
+    "description": "Logo Liverpool FC (2024).",
+    "kind": "club identity artwork",
+    "notes": "Unmodified Wikimedia thumbnail. Trademark rights remain with respective owners."
+  },
+  "Serbia": {
+    "file": "flag-rs.svg",
+    "source": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/flags/4x3/rs.svg",
+    "author": "Panayiotis Lipiridis and contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/0b7f5e045459dcbe10dcfa81cd8d4a03d47f3499/LICENSE",
+    "kind": "national flag, not federation crest"
+  }
+}

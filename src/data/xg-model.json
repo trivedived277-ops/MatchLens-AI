@@ -1,0 +1,60 @@
+{
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "dataset": "UEFA Euro 2024",
+  "sources": [
+    {
+      "dataset": "UEFA Euro 2024",
+      "source": "StatsBomb Open Data",
+      "shots": 1303
+    }
+  ],
+  "features": [
+    "distance_yards",
+    "angle_radians",
+    "header",
+    "open_play"
+  ],
+  "mean": [
+    19.10656690554211,
+    0.4404703539917983,
+    0.17567567567567569,
+    0.9636174636174636
+  ],
+  "scale": [
+    9.062713204480342,
+    0.25949544487904364,
+    0.38054399568456027,
+    0.18724007965419534
+  ],
+  "coef": [
+    -0.651160312906182,
+    0.3154028807350676,
+    -0.4415713582448505,
+    0.4726782490317747
+  ],
+  "intercept": -2.7795862284555186,
+  "sample": {
+    "matches": 51,
+    "shots": 1303,
+    "train_matches": 38,
+    "test_matches": 13,
+    "train_shots": 962,
+    "test_shots": 341,
+    "train_goals": 75,
+    "test_goals": 23
+  },
+  "evaluation": {
+    "model": {
+      "brier": 0.05474,
+      "log_loss": 0.21035,
+      "roc_auc": 0.7647
+    },
+    "constant_baseline": {
+      "brier": 0.06301,
+      "log_loss": 0.24779,
+      "roc_auc": 0.5
+    }
+  },
+  "split": "GroupShuffleSplit by match, seed=42; penalties, shootouts and out-of-bounds locations excluded.",
+  "limitations": "Educational logistic regression, not StatsBomb's proprietary model. No defensive pressure, goalkeeper positioning or tracking. Model evaluated on held-out matches, not external competitions."
+}
